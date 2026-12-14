@@ -1,59 +1,60 @@
 {
-    "date": "2026-11-15 16:45",
-    "stability_index": 48,
+    "date": "2026-12-14 23:30",
+    "stability_index": 46,
     "model_accuracy": 94,
-    "global_analysis": "Mise à jour Février 2026. L'accélération technologique (Variance IA) découple le progrès technique de la stabilité sociale. La Noosphère subit une corruption critique.",
+    "global_analysis": "Mise à jour Décembre 2026. Le système mondial entre en phase de compression : l'El Niño le plus puissant jamais mesuré et l'échec des négociations climatiques amplifient l'entropie biosphérique, pendant que la dette du capital-IA et le resserrement monétaire fragilisent le vecteur financier. La désescalade partielle au Moyen-Orient ne compense ni la guerre d'Ukraine ni la fragmentation en blocs. La Variance technologique continue de découpler la puissance de calcul de la stabilité sociale ; l'indice recule sous le seuil de 48.",
     "pillars": {
         "technologie_ia": {
-            "score": 89,
-            "comment": "Déploiement d'agents autonomes de niveau 2.",
-            "trend": "stable"
+            "score": 90,
+            "comment": "Agents autonomes et calcul quantique en accélération ; risques de désalignement en hausse selon les laboratoires eux-mêmes.",
+            "trend": "up"
         },
         "environnement": {
-            "score": 32,
-            "comment": "Anomalie thermique persistante (+1.6°C).",
-            "trend": "stable"
+            "score": 27,
+            "comment": "El Niño record, pic thermique attendu en janvier ; négociations climatiques en échec.",
+            "trend": "down"
         },
         "energie": {
-            "score": 55,
-            "comment": "Réseaux stables, stockage en progrès.",
-            "trend": "stable"
+            "score": 52,
+            "comment": "La demande des centres de données sature les réseaux ; repli pétrolier sur fond de désescalade régionale.",
+            "trend": "down"
         },
         "geopolitique": {
-            "score": 25,
-            "comment": "Fragmentation en blocs hostiles.",
-            "trend": "stable"
+            "score": 24,
+            "comment": "Ukraine sans issue, blocs hostiles consolidés ; accalmie fragile au Moyen-Orient.",
+            "trend": "down"
         },
         "demographie_social": {
-            "score": 37,
-            "comment": "Friction sociale anti-automatisation.",
-            "trend": "stable"
+            "score": 35,
+            "comment": "Faim et déplacements en hausse, poussée des droites nationalistes en Europe.",
+            "trend": "down"
         },
         "finance": {
-            "score": 47,
-            "comment": "Stabilisation par assouplissement monétaire.",
-            "trend": "stable"
+            "score": 44,
+            "comment": "Resserrement monétaire et dette massive du capital-IA : le coût du boom devient visible.",
+            "trend": "down"
         },
         "sante_bio": {
-            "score": 60,
-            "comment": "Vigilance zoonotique élevée.",
-            "trend": "stable"
+            "score": 52,
+            "comment": "Épidémie d'Ebola en RDC au-delà de 13 000 cas confirmés ; vigilance zoonotique maximale.",
+            "trend": "down"
         },
         "espace": {
-            "score": 40,
-            "comment": "Expansion commerciale orbitale.",
-            "trend": "stable"
+            "score": 43,
+            "comment": "Expansion commerciale orbitale et plan européen d'astronautes en orbite basse d'ici 2036.",
+            "trend": "up"
         },
         "information": {
-            "score": 33,
-            "comment": "Saturation par deepfakes indétectables.",
-            "trend": "stable"
+            "score": 30,
+            "comment": "Cyberattaques assistées par IA et saturation de la noosphère par les deepfakes.",
+            "trend": "down"
         }
     },
     "alerts": [
-        "📅 2030 : la Friction Géopolitique catalyse l'Entropie Climatique. Probabilité de rupture de la chaîne causale : 62%.",
-        "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
-        "⚔️ Σ_CONFLICT : Tensions maximales"
+        "🌡️ Ω_BIOSPHERE : El Niño record, seuil critique dépassé",
+        "🦠 Σ_BIOHAZARD : Ebola RDC, 13 000 cas confirmés",
+        "💸 Δ_FINANCE : Dette du capital-IA sous tension monétaire",
+        "⚔️ Σ_CONFLICT : Tensions maximales, désescalade régionale fragile"
     ],
     "archives": [
         {
