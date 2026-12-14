@@ -1,116 +1,49 @@
 {
-    "date": "2026-12-14 23:30",
-    "stability_index": 46,
-    "model_accuracy": 94,
-    "global_analysis": "Mise à jour Décembre 2026. Le système mondial entre en phase de compression : l'El Niño le plus puissant jamais mesuré et l'échec des négociations climatiques amplifient l'entropie biosphérique, pendant que la dette du capital-IA et le resserrement monétaire fragilisent le vecteur financier. La désescalade partielle au Moyen-Orient ne compense ni la guerre d'Ukraine ni la fragmentation en blocs. La Variance technologique continue de découpler la puissance de calcul de la stabilité sociale ; l'indice recule sous le seuil de 48.",
+    "date": "2026-12-14 23:32",
+    "stability_index": 44,
+    "model_accuracy": 100,
+    "global_analysis": "Mise à jour Décembre 2026. Le système mondial entre en phase de compression : l'El Niño le plus puissant jamais mesuré et l'échec des négociations climatiques amplifient l'entropie biosphérique, pendant que la dette du capital-IA et le resserrement monétaire fragilisent le vecteur financier. L'épidémie d'Ebola en RDC et la vague de cyberattaques assistées par IA dégradent les piliers sanitaire et informationnel. La désescalade partielle au Moyen-Orient ne compense ni la guerre d'Ukraine ni la fragmentation en blocs. La Variance technologique continue de découpler la puissance de calcul de la stabilité sociale.",
     "pillars": {
         "technologie_ia": {
             "score": 90,
-            "comment": "Agents autonomes et calcul quantique en accélération ; risques de désalignement en hausse selon les laboratoires eux-mêmes.",
-            "trend": "up"
+            "comment": "Agents autonomes et calcul quantique en accélération ; risques de désalignement en hausse."
         },
         "environnement": {
             "score": 27,
-            "comment": "El Niño record, pic thermique attendu en janvier ; négociations climatiques en échec.",
-            "trend": "down"
+            "comment": "El Niño record, pic thermique attendu en janvier ; négociations climatiques en échec."
         },
         "energie": {
-            "score": 52,
-            "comment": "La demande des centres de données sature les réseaux ; repli pétrolier sur fond de désescalade régionale.",
-            "trend": "down"
+            "score": 55,
+            "comment": "Pétrole en repli sur désescalade régionale ; réseaux sous tension des centres de données."
         },
         "geopolitique": {
-            "score": 24,
-            "comment": "Ukraine sans issue, blocs hostiles consolidés ; accalmie fragile au Moyen-Orient.",
-            "trend": "down"
+            "score": 23,
+            "comment": "Ukraine sans issue et blocs hostiles consolidés ; accalmie fragile au Moyen-Orient."
         },
         "demographie_social": {
-            "score": 35,
-            "comment": "Faim et déplacements en hausse, poussée des droites nationalistes en Europe.",
-            "trend": "down"
+            "score": 34,
+            "comment": "Faim et déplacements en hausse, poussée des droites nationalistes en Europe."
         },
         "finance": {
-            "score": 44,
-            "comment": "Resserrement monétaire et dette massive du capital-IA : le coût du boom devient visible.",
-            "trend": "down"
+            "score": 46,
+            "comment": "Resserrement monétaire et dette massive du capital-IA sous tension."
         },
         "sante_bio": {
             "score": 52,
-            "comment": "Épidémie d'Ebola en RDC au-delà de 13 000 cas confirmés ; vigilance zoonotique maximale.",
-            "trend": "down"
+            "comment": "Épidémie d'Ebola en RDC au-delà de 13 000 cas confirmés."
         },
         "espace": {
             "score": 43,
-            "comment": "Expansion commerciale orbitale et plan européen d'astronautes en orbite basse d'ici 2036.",
-            "trend": "up"
+            "comment": "Expansion commerciale orbitale et plan européen d'astronautes d'ici 2036."
         },
         "information": {
-            "score": 30,
-            "comment": "Cyberattaques assistées par IA et saturation de la noosphère par les deepfakes.",
-            "trend": "down"
+            "score": 29,
+            "comment": "Cyberattaques majeures assistées par IA, noosphère saturée de deepfakes."
         }
     },
     "alerts": [
-        "🌡️ Ω_BIOSPHERE : El Niño record, seuil critique dépassé",
-        "🦠 Σ_BIOHAZARD : Ebola RDC, 13 000 cas confirmés",
-        "💸 Δ_FINANCE : Dette du capital-IA sous tension monétaire",
-        "⚔️ Σ_CONFLICT : Tensions maximales, désescalade régionale fragile"
+        "✅ DATA UPDATE 2026-12",
+        "⚠️ Analyse Seldonienne en cours..."
     ],
-    "archives": [
-        {
-            "year": "1914",
-            "score": 30,
-            "desc": "Rupture de l'équilibre des alliances"
-        },
-        {
-            "year": "1918",
-            "score": 42,
-            "desc": "Effondrement démographique viral"
-        },
-        {
-            "year": "1929",
-            "score": 45,
-            "desc": "Dislocation des vecteurs de crédit"
-        },
-        {
-            "year": "1939",
-            "score": 20,
-            "desc": "Friction cinétique globale"
-        },
-        {
-            "year": "1945",
-            "score": 10,
-            "desc": "Entropie géopolitique maximale"
-        },
-        {
-            "year": "1962",
-            "score": 62,
-            "desc": "Tension nucléaire critique"
-        },
-        {
-            "year": "1973",
-            "score": 65,
-            "desc": "Choc des ressources fossiles"
-        },
-        {
-            "year": "2001",
-            "score": 58,
-            "desc": "Asymétrie sécuritaire globale"
-        },
-        {
-            "year": "2008",
-            "score": 50,
-            "desc": "Toxicité des actifs financiers"
-        },
-        {
-            "year": "2020",
-            "score": 45,
-            "desc": "Pandémie systémique de classe 4"
-        },
-        {
-            "year": "2022",
-            "score": 45,
-            "desc": "Retour de la guerre haute intensité"
-        }
-    ]
+    "archives": []
 }
