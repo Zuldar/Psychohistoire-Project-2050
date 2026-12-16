@@ -163,5 +163,20 @@
             "espace": 40,
             "information": 33
         }
+    },
+    {
+        "year": "2026-12-14 23:35",
+        "stability_index": 46,
+        "pillars": {
+            "technologie_ia": 90,
+            "environnement": 27,
+            "energie": 55,
+            "geopolitique": 23,
+            "demographie_social": 34,
+            "finance": 46,
+            "sante_bio": 52,
+            "espace": 43,
+            "information": 29
+        }
     }
 ]

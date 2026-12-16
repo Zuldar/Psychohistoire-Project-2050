@@ -1,7 +1,7 @@
 {
-    "date": "2026-12-14 23:35",
+    "date": "2026-12-16 04:37",
     "stability_index": 46,
-    "model_accuracy": 94,
+    "model_accuracy": 95,
     "global_analysis": "Mise à jour Décembre 2026. Le système mondial entre en phase de compression : l'El Niño le plus puissant jamais mesuré et l'échec des négociations climatiques amplifient l'entropie biosphérique, pendant que la dette du capital-IA et le resserrement monétaire fragilisent le vecteur financier. L'épidémie d'Ebola en RDC et la vague de cyberattaques assistées par IA dégradent les piliers sanitaire et informationnel. La désescalade partielle au Moyen-Orient ne compense ni la guerre d'Ukraine ni la fragmentation en blocs. La Variance technologique continue de découpler la puissance de calcul de la stabilité sociale.",
     "pillars": {
         "technologie_ia": {
@@ -12,7 +12,7 @@
         "environnement": {
             "score": 27,
             "comment": "El Niño record, pic thermique attendu en janvier ; négociations climatiques en échec.",
-            "trend": "down"
+            "trend": "stable"
         },
         "energie": {
             "score": 55,
@@ -22,12 +22,12 @@
         "geopolitique": {
             "score": 23,
             "comment": "Ukraine sans issue et blocs hostiles consolidés ; accalmie fragile au Moyen-Orient.",
-            "trend": "down"
+            "trend": "stable"
         },
         "demographie_social": {
             "score": 34,
             "comment": "Faim et déplacements en hausse, poussée des droites nationalistes en Europe.",
-            "trend": "down"
+            "trend": "stable"
         },
         "finance": {
             "score": 46,
@@ -37,17 +37,17 @@
         "sante_bio": {
             "score": 52,
             "comment": "Épidémie d'Ebola en RDC au-delà de 13 000 cas confirmés.",
-            "trend": "down"
+            "trend": "stable"
         },
         "espace": {
             "score": 43,
             "comment": "Expansion commerciale orbitale et plan européen d'astronautes d'ici 2036.",
-            "trend": "up"
+            "trend": "stable"
         },
         "information": {
             "score": 29,
             "comment": "Cyberattaques majeures assistées par IA, noosphère saturée de deepfakes.",
-            "trend": "down"
+            "trend": "stable"
         }
     },
     "alerts": [
