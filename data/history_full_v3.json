@@ -2017,17 +2017,17 @@
     },
     {
         "year": "2026",
-        "stability_index": 46,
+        "stability_index": 45,
         "pillars": {
-            "technologie_ia": 90,
-            "environnement": 27,
-            "energie": 55,
-            "geopolitique": 23,
             "demographie_social": 34,
-            "finance": 46,
-            "sante_bio": 52,
+            "energie": 55,
+            "environnement": 27,
             "espace": 43,
-            "information": 29
+            "finance": 46,
+            "geopolitique": 23,
+            "information": 29,
+            "sante_bio": 52,
+            "technologie_ia": 85
         },
         "description": ""
     }
