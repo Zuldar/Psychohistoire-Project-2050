@@ -1,366 +1,279 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seldon Project | Prime Radiant</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <style>
-        #error-box { display: none; background: rgba(255,0,0,0.2); border: 2px solid red; color: #fff; padding: 20px; margin: 20px 0; font-family: monospace; z-index:9999; position:relative; }
-        
-        /* STYLE ARCHIVES V31 - LISTE */
-        .archives-box { margin-top: 40px; border-top: 1px solid var(--glass-border); padding-top: 20px; color: #888; font-family: 'Share Tech Mono'; font-size: 0.85rem; }
-        .archive-item { 
-            display: flex; align-items: center; gap: 10px; margin-bottom: 8px; padding: 5px; 
-            border-bottom: 1px solid rgba(255,255,255,0.05); transition:0.3s;
-        }
-        .archive-item:hover { background: rgba(255,255,255,0.02); color: #fff; }
-        .archive-year { color: var(--neon-red); font-weight: bold; font-family: 'Orbitron'; min-width: 60px; }
-        .archive-score { color: #555; font-size: 0.8em; margin-right: 10px; }
-        .archive-desc { color: #aaa; font-style: italic; }
-        
-        .accuracy-box { position: absolute; top: 20px; right: 20px; text-align: right; }
-        .accuracy-label { font-size: 0.7em; color: #555; font-family: 'Share Tech Mono'; letter-spacing: 1px; }
-        .accuracy-val { font-family: 'Orbitron'; font-size: 1.2em; font-weight: bold; }
-        @media (max-width: 600px) { .accuracy-box { position: relative; top: 0; right: 0; text-align: center; margin-top: 10px; } }
-
-        /* FLÈCHES DE TENDANCE */
-        .trend-arrow { 
-            font-size: 0.55em; 
-            margin-left: 6px; 
-            vertical-align: middle;
-            display: inline-block;
-        }
-        .trend-up { color: var(--neon-green); }
-        .trend-down { color: var(--neon-red); }
-        .trend-stable { color: #666; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seldon Project | Prime Radiant</title>
+<meta name="description" content="Indice de stabilité mondiale du modèle psychohistorique Seldon : 9 piliers, projections 2027-2036.">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="container">
 
-    <div class="container">
-        <header>
-            <div>
-                <h1>SELDON PROJECT</h1>
-                <div style="color: var(--neon-blue); letter-spacing: 4px; font-size: 0.8rem; font-family: 'Share Tech Mono';">PRIME RADIANT TERMINAL</div>
-            </div>
-            <div class="accuracy-box">
-                <div class="accuracy-label">RADIANT ACCURACY</div>
-                <div id="model-accuracy" class="accuracy-val">--%</div>
-            </div>
-            <div id="last-update" class="status-pill">INITIALIZING...</div>
-        </header>
-
-        <div id="error-box"></div>
-
-        <div class="score-hud">
-            <div id="global-status" class="hud-label">CALCULATING...</div>
-            <div id="global-score" class="big-number">--%</div>
-            <div class="hud-label" style="color:var(--neon-blue)">INDICE DE STABILITÉ GLOBAL</div>
-        </div>
-
-        <div class="chart-wrapper"><canvas id="trendChart" height="300"></canvas></div>
-
-<!-- ✅ PRIME RADIANT 3D -->
-<div class="radiant-3d-wrapper">
-    <div class="radiant-3d-header">
-        <span class="blink">█</span> PRIME RADIANT CORE — VISUALISATION HOLOGRAPHIQUE
+  <header>
+    <div class="brand">
+      <h1>SELDON PROJECT</h1>
+      <div class="brand-sub">PRIME RADIANT TERMINAL</div>
     </div>
-    
+    <div class="header-meta">
+      <div class="meta-box">
+        <span class="meta-label">DERNIÈRE MISE À JOUR</span>
+        <span id="last-update" class="meta-val">INITIALIZING…</span>
+      </div>
+      <div class="meta-box" id="tension-box" hidden>
+        <span class="meta-label">INDICE DE TENSION</span>
+        <span id="tension-val" class="meta-val tension">--/100</span>
+      </div>
+      <nav class="header-links">
+        <a href="aide.html">Aide</a>
+        <a href="https://github.com/Zuldar/Psychohistoire-Project-2050/blob/main/docs/METHODOLOGY.md" target="_blank" rel="noopener">Méthodologie</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="error-box" role="alert"></div>
+
+  <!-- PREMIER ÉCRAN : INDICE + PILIERS -->
+  <section class="score-hud" aria-label="Indice de stabilité global">
+    <div id="global-status" class="hud-label">CALCULATING…</div>
+    <div id="global-score" class="big-number">--%</div>
+    <div class="hud-label hud-sub">INDICE DE STABILITÉ GLOBAL</div>
+  </section>
+
+  <section aria-label="Les 9 piliers">
+    <h2 class="section-title"><span class="blink">█</span> LES 9 PILIERS</h2>
+    <div id="pillars-grid" class="grid"></div>
+  </section>
+
+  <!-- GRAPHIQUE -->
+  <section aria-label="Historique et projections">
+    <h2 class="section-title"><span class="blink">█</span> HISTORIQUE &amp; PROJECTIONS 2027-2036</h2>
+    <div class="chart-wrapper"><canvas id="trendChart"></canvas></div>
+    <p class="chart-note">Historique récent, puis trois scénarios : optimiste, tendanciel, effondrement. Le creux correspond au choc de crise du modèle, étalé sur deux ans (grille V2).</p>
+  </section>
+
+  <!-- PRIME RADIANT 3D -->
+  <section class="radiant-3d-wrapper" aria-label="Prime Radiant 3D">
+    <h2 class="section-title"><span class="blink">█</span> PRIME RADIANT CORE — VISUALISATION HOLOGRAPHIQUE</h2>
     <div class="radiant-3d-container">
-        <canvas id="prime-radiant-sphere"></canvas>
-        
-        <div id="event-tooltip" class="event-tooltip" style="display: none;">
-            <div class="event-year"></div>
-            <div class="event-score"></div>
-            <div class="event-desc"></div>
-        </div>
+      <canvas id="prime-radiant-sphere"></canvas>
+      <div id="event-tooltip" class="event-tooltip" style="display:none">
+        <div class="event-year"></div>
+        <div class="event-score"></div>
+        <div class="event-desc"></div>
+      </div>
     </div>
-    
     <div class="radiant-legend">
-        <div class="legend-item">
-            <span class="legend-dot" style="background: var(--neon-green);"></span>
-            Stabilité élevée (60-100)
-        </div>
-        <div class="legend-item">
-            <span class="legend-dot" style="background: var(--neon-yellow);"></span>
-            Instabilité (40-59)
-        </div>
-        <div class="legend-item">
-            <span class="legend-dot" style="background: var(--neon-red);"></span>
-            Crise majeure (0-39)
-        </div>
+      <span class="legend-item"><span class="legend-dot" style="background:var(--neon-green)"></span>Stabilité élevée (60-100)</span>
+      <span class="legend-item"><span class="legend-dot" style="background:var(--neon-yellow)"></span>Instabilité (40-59)</span>
+      <span class="legend-item"><span class="legend-dot" style="background:var(--neon-red)"></span>Crise majeure (0-39)</span>
     </div>
+  </section>
+
+  <!-- ANALYSE + ALERTES -->
+  <section class="terminal-box" aria-label="Analyse stratégique">
+    <h2 class="section-title"><span class="blink">█</span> ANALYSE STRATÉGIQUE DU NOYAU</h2>
+    <div id="analysis-text" class="analysis-text">Chargement…</div>
+    <div id="container-crisis" hidden><div class="alert-group-title gold">🔮 PROJECTION DU RADIANT</div><ul id="list-crisis" class="alerts-list"></ul></div>
+    <div id="container-critical" hidden><div class="alert-group-title red">🚨 MENACES IMMÉDIATES</div><ul id="list-critical" class="alerts-list"></ul></div>
+    <div id="container-warning" hidden><div class="alert-group-title yellow">⚠️ VIGILANCE</div><ul id="list-warning" class="alerts-list"></ul></div>
+    <div id="container-info" hidden><div class="alert-group-title green">ℹ️ STABLE</div><ul id="list-info" class="alerts-list"></ul></div>
+  </section>
+
+  <!-- ARCHIVES -->
+  <section class="archives-box" aria-label="Archives historiques">
+    <h2 class="section-title">📜 ARCHIVES HISTORIQUES DU RADIANT</h2>
+    <p class="archives-note">Reconstitution illustrative : ces scores anciens sont une interpolation du modèle, pas des mesures.</p>
+    <div id="archives-list">Chargement des archives…</div>
+  </section>
+
+  <footer>
+    PROJECTION GENERATED BY PSYCHOHISTORY_BOT V37 // GITHUB ACTIONS<br>
+    GRILLE V2 · TERMINAL SESSION ID: 0X-SELDON-V2 ·
+    <a href="aide.html">AIDE</a> ·
+    <a href="https://github.com/Zuldar/Psychohistoire-Project-2050/blob/main/docs/METHODOLOGY.md" target="_blank" rel="noopener">MÉTHODOLOGIE</a>
+  </footer>
 </div>
 
-<!-- Three.js CDN -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="js/prime-radiant-3d.js"></script>
-        <div class="terminal-box">
-            <div class="terminal-header"><span class="blink">█</span> ANALYSE STRATÉGIQUE DU NOYAU</div>
-            <div id="analysis-text" class="analysis-text">Chargement...</div>
-            <div id="container-crisis" style="display:none"><div class="alert-group-title" style="color:var(--gold);">🔮 PROJECTION DU RADIANT</div><ul id="list-crisis" class="alerts-list"></ul></div>
-            <div id="container-critical" style="display:none"><div class="alert-group-title" style="color:var(--neon-red);">🚨 MENACES IMMÉDIATES</div><ul id="list-critical" class="alerts-list"></ul></div>
-            <div id="container-warning" style="display:none"><div class="alert-group-title">⚠️ VIGILANCE</div><ul id="list-warning" class="alerts-list"></ul></div>
-            <div id="container-info" style="display:none"><div class="alert-group-title">ℹ️ STABLE</div><ul id="list-info" class="alerts-list"></ul></div>
-        </div>
+<script>
+window.onerror = function (msg) {
+  const box = document.getElementById('error-box');
+  box.style.display = 'block';
+  box.textContent = '⛔ ERREUR : ' + msg;
+  return false;
+};
 
-        <div id="pillars-grid" class="grid"></div>
-        
-        <div class="archives-box">
-            <div style="margin-bottom:15px; text-transform:uppercase; letter-spacing:2px; color:var(--neon-blue);">📜 Archives Historiques du Radiant</div>
-            <div id="archives-list">Chargement des archives...</div>
-        </div>
+const names = {
+  energie: '⚡ ÉNERGIE', environnement: '🌍 CLIMAT', espace: '🚀 ESPACE',
+  demographie_social: '👥 SOCIAL', sante_bio: '🧬 BIO-SANTÉ',
+  geopolitique: '⚔️ GÉOPOLITIQUE', technologie_ia: '🤖 TECH & IA',
+  finance: '💰 FINANCE', information: '🧠 NOOSPHÈRE'
+};
+const definitions = {
+  energie: 'Disponibilité et stabilité des flux énergétiques.',
+  environnement: "État d'intégrité de la biosphère.",
+  espace: "Expansion et stabilité de l'activité orbitale.",
+  demographie_social: 'Cohésion du tissu social et flux migratoires.',
+  sante_bio: 'Résilience biologique et menaces sanitaires.',
+  geopolitique: 'Tensions et conflits entre puissances.',
+  technologie_ia: 'Stabilité du progrès technologique et de ses garde-fous.',
+  finance: 'Fluidité et solidité des flux de crédit.',
+  information: 'Hygiène de la Noosphère : désinformation, guerre hybride.'
+};
+const alertTranslator = {
+  'Ω_BIOSPHERE': 'CLIMAT', 'Σ_CONFLICT': 'GÉOPOLITIQUE', 'Δ_SINGULARITY': 'TECH & IA',
+  'Ψ_MASS': 'SOCIAL', '⚡_ENTROPY': 'ÉNERGIE', '📉_CREDIT_FLOW': 'FINANCE'
+};
+const trendIcons = { up: '▲', down: '▼', stable: '▬' };
 
-        <footer>PROJECTION GENERATED BY PSYCHOHISTORY_BOT // GITHUB ACTIONS<br>TERMINAL SESSION ID: 0X-SELDON-V31</footer>
-    </div>
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function scoreOf(v) { return (v && typeof v === 'object') ? v.score : v; }
+function calculateStability(pillars, weights) {
+  let sum = 0, wsum = 0;
+  for (const [key, data] of Object.entries(pillars || {})) {
+    const w = weights[key] || 1.0;
+    sum += scoreOf(data) * w; wsum += w;
+  }
+  return wsum ? Math.round(sum / wsum) : 0;
+}
 
-    <script>
-        window.onerror = function(msg, url, lineNo, columnNo, error) {
-            const errorBox = document.getElementById('error-box'); 
-            errorBox.style.display = 'block';
-            errorBox.innerHTML += `<strong>⛔ ERREUR :</strong> ${msg}<br>Ligne: ${lineNo}<br>Fichier: ${url}<br><br>`; 
-            console.error('Erreur détectée:', msg, error);
-            return false; 
-        };
+async function loadData() {
+  const t = Date.now();
+  const current = await (await fetch('data/current_state.json?v=' + t)).json();
+  const weights = await (await fetch('data/weights.json?v=' + t)).json();
+  let history = [], scenarios = {};
+  try { const r = await fetch('data/recent_history.json?v=' + t); if (r.ok) history = await r.json(); } catch (e) { console.warn('historique', e); }
+  try { const r = await fetch('data/projection_2036.json?v=' + t); if (r.ok) scenarios = (await r.json()).scenarios || {}; } catch (e) { console.warn('projections', e); }
 
-        const names = { 
-            "energie": "⚡ ÉNERGIE", 
-            "environnement": "🌍 CLIMAT", 
-            "espace": "🚀 ESPACE", 
-            "demographie_social": "👥 SOCIAL", 
-            "sante_bio": "🧬 BIO-SANTÉ", 
-            "geopolitique": "⚔️ GÉOPOLITIQUE", 
-            "technologie_ia": "🤖 TECH & IA", 
-            "finance": "💰 FINANCE", 
-            "information": "🧠 NOOSPHÈRE" 
-        };
-        
-        const definitions = { 
-            "energie": "Indice de disponibilité énergétique globale.", 
-            "environnement": "État d'intégrité de la biosphère.", 
-            "espace": "Vecteur d'expansion exosphérique.", 
-            "demographie_social": "Cohésion du tissu social.", 
-            "sante_bio": "Résilience biologique.", 
-            "geopolitique": "Tension tectonique.", 
-            "technologie_ia": "Accélération technologique.", 
-            "finance": "Fluidité des flux de crédits.", 
-            "information": "Hygiène de la Noosphère." 
-        };
-        
-        const alertTranslator = { 
-            "Ω_BIOSPHERE": "CLIMAT", 
-            "Σ_CONFLICT": "GÉOPOLITIQUE", 
-            "Δ_SINGULARITY": "TECH & IA", 
-            "Ψ_MASS": "SOCIAL", 
-            "⚡_ENTROPY": "ÉNERGIE", 
-            "📉_CREDIT_FLOW": "FINANCE" 
-        };
+  const score = current.stability_index;
+  document.getElementById('last-update').textContent = current.date || '—';
+  document.getElementById('global-score').textContent = score + '%';
+  const st = document.getElementById('global-status');
+  if (score > 60) { st.textContent = 'SYSTEM STABLE'; st.style.color = 'var(--neon-green)'; }
+  else if (score > 40) { st.textContent = 'SYSTEM UNSTABLE'; st.style.color = 'var(--neon-yellow)'; }
+  else { st.textContent = 'CRITICAL FAILURE'; st.style.color = 'var(--neon-red)'; }
 
-        // Icônes et couleurs pour les tendances
-        const trendIcons = {
-            "up": "▲",
-            "down": "▼",
-            "stable": "▬"
-        };
-        const trendClasses = {
-            "up": "trend-up",
-            "down": "trend-down",
-            "stable": "trend-stable"
-        };
+  if (current.global_analysis) document.getElementById('analysis-text').textContent = current.global_analysis;
 
-        async function calculateStability(pillars, weights) {
-            let weightedSum = 0;
-            let totalWeight = 0;
-            
-            for (const [key, data] of Object.entries(pillars)) {
-                const score = (typeof data === 'object' && data.score) ? data.score : data;
-                const weight = weights[key] || 1.0;
-                
-                weightedSum += score * weight;
-                totalWeight += weight;
-            }
-            
-            return Math.round(weightedSum / totalWeight);
-        }
+  // Indice de tension extrait de l'alerte 📅 (V2), sinon masqué
+  const crisisAlert = (current.alerts || []).find(a => a.includes('📅'));
+  const m = crisisAlert && crisisAlert.match(/tension[^:]*:\s*(\d+)\s*\/\s*100/i);
+  if (m) {
+    document.getElementById('tension-val').textContent = m[1] + '/100';
+    document.getElementById('tension-box').hidden = false;
+  }
 
-        async function loadData() {
-            try {
-                const time = new Date().getTime(); 
-                let response_current = await fetch('data/current_state.json?v=' + time);
-                const current = await response_current.json();
-                
-                // Charger les poids
-                let response_weights = await fetch('data/weights.json?v=' + time);
-                const weights = await response_weights.json();
+  // Alertes classées
+  const lists = { crisis: 'list-crisis', crit: 'list-critical', warn: 'list-warning', info: 'list-info' };
+  const seen = { crisis: false, crit: false, warn: false, info: false };
+  for (const id of Object.values(lists)) document.getElementById(id).innerHTML = '';
+  (current.alerts || []).forEach(alert => {
+    const li = document.createElement('li');
+    if (alert.includes('📅')) {
+      const raw = alert.replace('📅', '').trim(), i = raw.indexOf(':');
+      const y = i > -1 ? raw.slice(0, i).trim() : 'FUTUR';
+      const msg = i > -1 ? raw.slice(i + 1).trim() : raw;
+      li.className = 'alert-item alert-crisis';
+      li.innerHTML = `<span class="badge b-gold">${esc(y)}</span><span class="alert-msg gold-msg">« ${esc(msg)} »</span>`;
+      document.getElementById(lists.crisis).appendChild(li); seen.crisis = true;
+    } else if (/SINGULARITÉ|CLIMAT|GUERRE|Ω_|Σ_|Δ_|DIVERGENCE/.test(alert)) {
+      let txt = alert;
+      for (const [k, v] of Object.entries(alertTranslator)) txt = txt.split(k).join(v);
+      li.className = 'alert-item alert-crit';
+      li.innerHTML = `<span class="badge b-red">CRITIQUE</span><span class="alert-msg">${esc(txt.replace(/[⚠️🔴⚔️📈🔥]/g, '').trim())}</span>`;
+      document.getElementById(lists.crit).appendChild(li); seen.crit = true;
+    } else if (/STABLE|✅/.test(alert)) {
+      li.className = 'alert-item alert-info';
+      li.innerHTML = `<span class="badge b-green">INFO</span><span class="alert-msg">${esc(alert.replace(/✅/g, '').trim())}</span>`;
+      document.getElementById(lists.info).appendChild(li); seen.info = true;
+    } else {
+      li.className = 'alert-item alert-warn';
+      li.innerHTML = `<span class="badge b-orange">WARN</span><span class="alert-msg">${esc(alert.replace(/[⚠️📈📉]/g, '').trim())}</span>`;
+      document.getElementById(lists.warn).appendChild(li); seen.warn = true;
+    }
+  });
+  document.getElementById('container-crisis').hidden = !seen.crisis;
+  document.getElementById('container-critical').hidden = !seen.crit;
+  document.getElementById('container-warning').hidden = !seen.warn;
+  document.getElementById('container-info').hidden = !seen.info;
 
-                let history = [];
-                try {
-                    let response_hist = await fetch('data/recent_history.json?v=' + time);
-                    if(response_hist.ok) history = await response_hist.json();
-                    else {
-                        let old_hist = await fetch('data/history_2020_2025.json');
-                        history = await old_hist.json();
-                    }
-                } catch(e) { console.warn("Erreur historique", e); }
+  // Piliers : commentaire visible, lisible au tactile
+  const grid = document.getElementById('pillars-grid');
+  grid.innerHTML = '';
+  for (const [key, val] of Object.entries(current.pillars || {})) {
+    const cv = Math.round(scoreOf(val));
+    const com = (val && typeof val === 'object' && val.comment) ? val.comment : '';
+    const trend = (val && typeof val === 'object' && val.trend) || 'stable';
+    const cls = cv < 40 ? 'bad' : cv < 60 ? 'mid' : 'good';
+    const card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = `
+      <div class="card-header">
+        <span class="card-title">${esc(names[key] || key)}</span>
+        <span class="card-score c-${cls}">${cv}%<span class="trend trend-${esc(trend)}" title="tendance ${esc(trend)}">${trendIcons[trend] || trendIcons.stable}</span></span>
+      </div>
+      <div class="progress-container"><div class="progress-bar bg-${cls}" style="width:${Math.max(0, Math.min(100, cv))}%"></div></div>
+      <p class="card-def">${esc(definitions[key] || '')}</p>
+      ${com ? `<p class="card-comment">${esc(com)}</p>` : ''}`;
+    grid.appendChild(card);
+  }
 
-                let scenarios = {};
-                try { 
-                    let r = await fetch('data/projection_2036.json?v=' + time); 
-                    if (r.ok) scenarios = (await r.json()).scenarios || {}; 
-                } catch(e) {
-                    console.warn("Erreur projections", e);
-                }
+  // Archives
+  const arch = document.getElementById('archives-list');
+  if (current.archives && current.archives.length) {
+    arch.innerHTML = current.archives.map(a =>
+      `<div class="archive-item"><span class="archive-year">${esc(a.year)}</span><span class="archive-score">[${esc(a.score)}%]</span><span class="archive-desc">${esc(a.desc || 'Donnée historique non classifiée.')}</span></div>`
+    ).join('');
+  } else arch.textContent = 'Synchronisation des archives…';
 
-                if(current.global_analysis) document.getElementById('analysis-text').textContent = current.global_analysis;
+  // Graphique historique + scénarios
+  const histLabels = history.map(h => h.year);
+  const histData = history.map(h => calculateStability(h.pillars, weights));
+  const labels = [...histLabels, String(new Date().getFullYear())];
+  const common = [...histData, score];
+  if (scenarios.tendantielle) scenarios.tendantielle.forEach(p => labels.push(p.year));
+  const pad = new Array(common.length - 1).fill(null);
+  const datasets = [{ label: 'HISTORIQUE', data: [...common, ...new Array(labels.length - common.length).fill(null)], borderColor: '#fff', borderWidth: 3, tension: 0.4, pointRadius: 0 }];
+  const addScenario = (key, label, color, dash, width) => {
+    if (!scenarios[key]) return;
+    datasets.push({ label, data: [...pad, score, ...scenarios[key].map(p => p.stability_index)], borderColor: color, borderDash: dash, borderWidth: width, tension: 0.3, pointRadius: 0 });
+  };
+  addScenario('optimiste', 'OPTIMISTE', '#00ff9d', [5, 5], 2);
+  addScenario('tendantielle', 'TENDANCE', '#00BFFF', [2, 2], 3);
+  addScenario('pessimiste', 'EFFONDREMENT', '#ff0055', [5, 5], 2);
 
-                const accEl = document.getElementById('model-accuracy');
-                if (current.model_accuracy !== undefined) {
-                    accEl.textContent = current.model_accuracy + "%";
-                    if(current.model_accuracy > 90) accEl.style.color = "var(--neon-green)";
-                    else if(current.model_accuracy > 70) accEl.style.color = "var(--neon-yellow)";
-                    else accEl.style.color = "var(--neon-red)";
-                } else { accEl.textContent = "N/A"; }
-
-                const listCrisis = document.getElementById('list-crisis'); listCrisis.innerHTML = '';
-                const listCrit = document.getElementById('list-critical'); listCrit.innerHTML = '';
-                const listWarn = document.getElementById('list-warning'); listWarn.innerHTML = '';
-                const listInfo = document.getElementById('list-info'); listInfo.innerHTML = '';
-                let hasCrisis=false, hasCrit=false, hasWarn=false, hasInfo=false;
-
-                if(current.alerts) {
-                    current.alerts.forEach(alert => {
-                        const li = document.createElement('li');
-                        if (alert.includes("📅")) {
-                            let raw = alert.replace("📅", "").trim(); let split = raw.indexOf(":");
-                            let y = "FUTUR", m = raw; if(split !== -1) { y=raw.substring(0,split).trim(); m=raw.substring(split+1).trim(); }
-                            li.className = 'alert-item alert-crisis';
-                            li.innerHTML = `<span class="badge b-gold">${y}</span> <span style="font-style:italic; color:#ffd700;">"${m}"</span>`;
-                            listCrisis.appendChild(li); hasCrisis = true;
-                        } else if (alert.includes("SINGULARITÉ") || alert.includes("CLIMAT") || alert.includes("GUERRE") || alert.includes("Ω_") || alert.includes("Σ_") || alert.includes("Δ_") || alert.includes("DIVERGENCE")) {
-                            li.className = 'alert-item alert-crit';
-                            let t = alert; for(const [k,v] of Object.entries(alertTranslator)) if(t.includes(k)) t=t.replace(k,v);
-                            li.innerHTML = `<span class="badge b-red">CRITIQUE</span> <span>${t.replace(/⚠️|🔴|⚔️|📈|🔥/g, "").trim()}</span>`;
-                            listCrit.appendChild(li); hasCrit = true;
-                        } else if (alert.includes("STABLE") || alert.includes("✅")) {
-                            li.className = 'alert-item alert-info'; li.innerHTML = `<span class="badge b-green">INFO</span> <span>${alert.replace(/✅/g, "")}</span>`;
-                            listInfo.appendChild(li); hasInfo = true;
-                        } else {
-                            li.className = 'alert-item alert-warn'; li.innerHTML = `<span class="badge b-orange">WARN</span> <span>${alert.replace(/⚠️|📈|📉/g, "")}</span>`;
-                            listWarn.appendChild(li); hasWarn = true;
-                        }
-                    });
-                }
-                document.getElementById('container-crisis').style.display = hasCrisis?'block':'none';
-                document.getElementById('container-critical').style.display = hasCrit?'block':'none';
-                document.getElementById('container-warning').style.display = hasWarn?'block':'none';
-                document.getElementById('container-info').style.display = hasInfo?'block':'none';
-
-                // ARCHIVES NARRATIVES
-                const archivesDiv = document.getElementById('archives-list');
-                if (current.archives && current.archives.length > 0) {
-                    archivesDiv.innerHTML = "";
-                    current.archives.forEach(arc => {
-                        const div = document.createElement('div');
-                        div.className = 'archive-item';
-                        let desc = arc.desc ? arc.desc : "Donnée historique non classifiée.";
-                        div.innerHTML = `
-                            <span class="archive-year">${arc.year}</span>
-                            <span class="archive-score">[${arc.score}%]</span>
-                            <span class="archive-desc">${desc}</span>
-                        `;
-                        archivesDiv.appendChild(div);
-                    });
-                } else { archivesDiv.textContent = "Synchronisation des archives..."; }
-
-                const histLabels = history.map(h => h.year);
-                const histData = await Promise.all(history.map(async h => await calculateStability(h.pillars, weights)));
-                const currentScore = current.stability_index;
-                const labels = [...histLabels, "2026"];
-                const dataCommon = [...histData, currentScore];
-                if(scenarios.tendantielle) scenarios.tendantielle.forEach(p => labels.push(p.year));
-                const emptyHist = new Array(dataCommon.length - 1).fill(null);
-                const startP = currentScore;
-                
-                const datasets = [{ label: 'HISTORIQUE', data: [...dataCommon, ...new Array(labels.length - dataCommon.length).fill(null)], borderColor: '#fff', borderWidth: 3, tension: 0.4, pointRadius: 0 }];
-                if (scenarios.tendantielle) {
-                    let dOpt = [...emptyHist, startP]; scenarios.optimiste.forEach(p=>dOpt.push(p.stability_index));
-                    datasets.push({ label: 'OPTIMISTE', data: dOpt, borderColor: '#00ff9d', borderDash: [5,5], borderWidth:2, pointRadius:0 });
-                    let dTen = [...emptyHist, startP]; scenarios.tendantielle.forEach(p=>dTen.push(p.stability_index));
-                    datasets.push({ label: 'TENDANCE', data: dTen, borderColor: '#00BFFF', borderDash: [2,2], borderWidth:3, pointRadius:0 });
-                    let dPess = [...emptyHist, startP]; scenarios.pessimiste.forEach(p=>dPess.push(p.stability_index));
-                    datasets.push({ label: 'EFFONDREMENT', data: dPess, borderColor: '#ff0055', borderDash: [5,5], borderWidth:2, pointRadius:0 });
-                }
-
-                if(window.myChart) window.myChart.destroy();
-                Chart.defaults.color = '#555'; Chart.defaults.font.family = "'Share Tech Mono', monospace";
-                window.myChart = new Chart(document.getElementById('trendChart'), { 
-                    type:'line', 
-                    data:{labels, datasets}, 
-                    options:{ 
-                        responsive:true, 
-                        maintainAspectRatio:false, 
-                        interaction:{mode:'index', intersect:false}, 
-                        plugins:{ 
-                            legend:{position:'bottom', labels:{usePointStyle:true, color:'#aaa', font:{family:'Orbitron', size:10}}}, 
-                            tooltip:{callbacks:{label:c=>c.dataset.label+": "+c.raw+"%"}} 
-                        }, 
-                        scales:{ 
-                            y:{grid:{color:'rgba(255,255,255,0.05)'}, beginAtZero:true, max:100}, 
-                            x:{grid:{display:false}} 
-                        } 
-                    } 
-                });
-
-                document.getElementById('last-update').textContent = "DATA: " + current.date;
-                document.getElementById('last-update').style.color = "var(--neon-green)";
-                document.getElementById('last-update').style.borderColor = "var(--neon-green)";
-                document.getElementById('global-score').textContent = currentScore + "%";
-                
-                const st = document.getElementById('global-status');
-                
-                if(currentScore>60) { st.textContent="SYSTEM STABLE"; st.style.color="var(--neon-green)"; }
-                else if(currentScore>40) { st.textContent="SYSTEM UNSTABLE"; st.style.color="var(--neon-yellow)"; }
-                else { st.textContent="CRITICAL FAILURE"; st.style.color="var(--neon-red)"; }
-
-                const grid = document.getElementById('pillars-grid'); grid.innerHTML = '';
-                for (const [key, val] of Object.entries(current.pillars)) {
-                    let sVal = (typeof val === 'object' && val.score) ? val.score : val;
-                    let com = (typeof val === 'object' && val.comment) ? val.comment : "";
-                    let trend = (typeof val === 'object' && val.trend) ? val.trend : "stable";
-                    let def = definitions[key] || "Donnée classifiée.";
-                    if(com) def += "<br><hr style='border:0; border-top:1px solid #444; margin:8px 0;'>👉 <em style='color:var(--neon-blue)'>" + com + "</em>";
-                    let cv = Math.round(sVal);
-                    let st = 'good'; if(cv<40) st='bad'; else if(cv<60) st='mid'; if(key==='technologie_ia' && cv>90) st='mid';
-                    let trendIcon = trendIcons[trend] || trendIcons.stable;
-                    let trendClass = trendClasses[trend] || trendClasses.stable;
-                    const c = document.createElement('div'); c.className = 'card';
-                    c.innerHTML = `<div class="card-header"><div class="card-title-box"><span class="card-title">${names[key]||key}</span><div class="info-icon">?<div class="tooltip-data"><strong style="color:var(--neon-blue); text-transform:uppercase; display:block; margin-bottom:5px;">${names[key]} (${cv}%)</strong>${def}</div></div></div><span class="card-score c-${st}">${cv}%<span class="trend-arrow ${trendClass}">${trendIcon}</span></span></div><div class="progress-container"><div class="progress-bar bg-${st}" style="width: ${cv}%"></div></div>`;
-                    grid.appendChild(c);
-                }
-            } catch(e) { 
-                console.error("Erreur dans loadData:", e);
-                const errorBox = document.getElementById('error-box');
-                errorBox.style.display = 'block';
-                errorBox.innerHTML += `<strong>⛔ ERREUR CRITIQUE :</strong> ${e.message}<br>`;
-                throw e; 
-            }
-        }
-        
-        loadData();
-
-        const tb = document.createElement('div'); tb.id = 'floating-tooltip'; document.body.appendChild(tb);
-        document.addEventListener('mouseover', e => { if(e.target.closest('.info-icon')) { const h = e.target.closest('.info-icon').querySelector('.tooltip-data'); if(h) { tb.innerHTML=h.innerHTML; tb.style.display='block'; moveTooltip(e); } } });
-        document.addEventListener('mousemove', e => { if(tb.style.display==='block') moveTooltip(e); });
-        document.addEventListener('mouseout', e => { if(e.target.closest('.info-icon')) tb.style.display='none'; });
-        function moveTooltip(e) {
-            const off=12, w=tb.offsetWidth, h=tb.offsetHeight, vw=window.innerWidth, vh=document.documentElement.clientHeight;
-            let l=e.clientX+off, t=e.clientY+off;
-            if(l+w>vw) l=e.clientX-w-off; if(t+h>vh) t=e.clientY-h-off;
-            tb.style.left=l+'px'; tb.style.top=t+'px';
-        }
-    </script>
+  if (window.myChart) window.myChart.destroy();
+  Chart.defaults.color = '#888';
+  Chart.defaults.font.family = "'Share Tech Mono', monospace";
+  window.myChart = new Chart(document.getElementById('trendChart'), {
+    type: 'line',
+    data: { labels, datasets },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { position: 'bottom', labels: { usePointStyle: true, color: '#aaa', font: { family: 'Orbitron', size: 10 } } },
+        tooltip: { callbacks: { label: c => c.raw == null ? null : c.dataset.label + ' : ' + c.raw + '%' } }
+      },
+      scales: {
+        y: { grid: { color: 'rgba(255,255,255,0.05)' }, beginAtZero: true, max: 100 },
+        x: { grid: { display: false }, ticks: { maxTicksLimit: 12 } }
+      }
+    }
+  });
+}
+loadData().catch(e => {
+  console.error(e);
+  const box = document.getElementById('error-box');
+  box.style.display = 'block';
+  box.textContent = '⛔ ERREUR CRITIQUE : ' + e.message;
+});
+</script>
 </body>
 </html>
