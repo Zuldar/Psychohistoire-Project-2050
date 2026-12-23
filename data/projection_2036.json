@@ -3,61 +3,61 @@
         "optimiste": [
             {
                 "year": "2027",
-                "stability_index": 48
+                "stability_index": 49
             },
             {
                 "year": "2028",
-                "stability_index": 51
+                "stability_index": 52
             },
             {
                 "year": "2029",
-                "stability_index": 54
+                "stability_index": 55
             },
             {
                 "year": "2030",
-                "stability_index": 45
+                "stability_index": 46
             },
             {
                 "year": "2031",
-                "stability_index": 54
+                "stability_index": 55
             },
             {
                 "year": "2032",
-                "stability_index": 63
+                "stability_index": 64
             },
             {
                 "year": "2033",
-                "stability_index": 66
+                "stability_index": 67
             },
             {
                 "year": "2034",
-                "stability_index": 69
+                "stability_index": 70
             },
             {
                 "year": "2035",
-                "stability_index": 72
+                "stability_index": 73
             },
             {
                 "year": "2036",
-                "stability_index": 75
+                "stability_index": 76
             }
         ],
         "tendantielle": [
             {
                 "year": "2027",
-                "stability_index": 45
+                "stability_index": 46
             },
             {
                 "year": "2028",
-                "stability_index": 44
+                "stability_index": 45
             },
             {
                 "year": "2029",
-                "stability_index": 44
+                "stability_index": 45
             },
             {
                 "year": "2030",
-                "stability_index": 32
+                "stability_index": 33
             },
             {
                 "year": "2031",
@@ -65,41 +65,41 @@
             },
             {
                 "year": "2032",
-                "stability_index": 43
+                "stability_index": 44
             },
             {
                 "year": "2033",
-                "stability_index": 43
+                "stability_index": 44
             },
             {
                 "year": "2034",
-                "stability_index": 43
+                "stability_index": 44
             },
             {
                 "year": "2035",
-                "stability_index": 42
+                "stability_index": 43
             },
             {
                 "year": "2036",
-                "stability_index": 42
+                "stability_index": 43
             }
         ],
         "pessimiste": [
             {
                 "year": "2027",
-                "stability_index": 41
+                "stability_index": 42
             },
             {
                 "year": "2028",
-                "stability_index": 37
+                "stability_index": 38
             },
             {
                 "year": "2029",
-                "stability_index": 33
+                "stability_index": 34
             },
             {
                 "year": "2030",
-                "stability_index": 17
+                "stability_index": 18
             },
             {
                 "year": "2031",
@@ -107,23 +107,23 @@
             },
             {
                 "year": "2032",
-                "stability_index": 22
+                "stability_index": 23
             },
             {
                 "year": "2033",
-                "stability_index": 18
+                "stability_index": 19
             },
             {
                 "year": "2034",
-                "stability_index": 14
+                "stability_index": 15
             },
             {
                 "year": "2035",
-                "stability_index": 10
+                "stability_index": 11
             },
             {
                 "year": "2036",
-                "stability_index": 6
+                "stability_index": 7
             }
         ]
     }
