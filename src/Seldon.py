@@ -64,10 +64,10 @@ def recalibrate_weights(current_score, predicted_score, current_pillars):
     
     if delta < 0:
         weakest = min(current_pillars, key=lambda k: current_pillars[k]['score'] if isinstance(current_pillars[k], dict) else current_pillars[k])
-        weights[weakest] = round(weights[weakest] + 0.1, 2)
+        weights[weakest] = round(min(1.5, weights[weakest] + 0.1), 2)
     else:
         strongest = max(current_pillars, key=lambda k: current_pillars[k]['score'] if isinstance(current_pillars[k], dict) else current_pillars[k])
-        weights[strongest] = round(weights[strongest] + 0.1, 2)
+        weights[strongest] = round(min(1.5, weights[strongest] + 0.1), 2)
     
     save_json(WEIGHTS_FILE, weights)
     return weights, True
@@ -203,7 +203,7 @@ def update_seldon():
     monthly_dir_check = "data/monthly"
     previous_pillars = None
     if os.path.exists(monthly_dir_check):
-        prev_files = sorted([f for f in os.listdir(monthly_dir_check) if f.endswith('.json')])
+        prev_files = sorted([f for f in os.listdir(monthly_dir_check) if f.endswith('.json') and f < datetime.now().strftime('%Y-%m') + '.json'])
         if prev_files:
             last_month = load_json(f"{monthly_dir_check}/{prev_files[-1]}")
             if last_month:
@@ -252,7 +252,7 @@ def update_seldon():
     else: 
         current['model_accuracy'] = 100
     
-    memory["predicted_score_for_today"] = new_score + random.choice([-1, 0, 1])
+    memory["predicted_score_for_today"] = new_score  # V2: plus de prédiction aléatoire
     save_json(MEMORY_FILE, memory)
 
     # D. DATE DE CRISE
@@ -315,7 +315,7 @@ def update_seldon():
     if new_score > 65:
         alerts.append("📅 HORIZON STABLE : Aucune convergence systémique immédiate.")
     else:
-        alerts.append(f"📅 {crisis_year} : {term_1} catalyse {term_2}. Probabilité de rupture de la chaîne causale : {psi_total}%.")
+        alerts.append(f"📅 {crisis_year} : {term_1} catalyse {term_2}. Indice de tension de la chaîne causale : {psi_total}/100.")
 
     if current['pillars']['environnement']['score'] < 40: 
         alerts.append("⚠️ Ω_BIOSPHERE : Seuil critique atteint")
@@ -335,7 +335,7 @@ def update_seldon():
         base = max(0, min(100, new_score + drift))
 
         if int(y) == crisis_year:
-            base -= 12
+            base -= 6  # V2: choc étalé sur 2 ans
         elif int(y) == crisis_year + 1:
             base -= 6
 

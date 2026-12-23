@@ -1,18 +1,18 @@
 {
-    "date": "2026-12-23 18:58",
-    "stability_index": 46,
+    "date": "2026-12-23 23:14",
+    "stability_index": 45,
     "model_accuracy": 96,
     "global_analysis": "Mise à jour du 23 décembre 2026, déclenchée par la première double récupération d'un système de lancement orbital : Starship Flight 16 a rattrapé son booster Super Heavy V3 le 21 décembre puis son vaisseau Ship 43 le 22 décembre après le déploiement de 24 Starlink V3, ouvrant la voie à une réutilisation intégrale. Le reste du système mondial reste en compression : l'El Niño le plus puissant jamais mesuré force le Paraguay à déclarer une catastrophe climatique nationale, les attaques de navires à Ormuz maintiennent le Brent autour de 91 dollars, l'Ukraine frappe et est frappée à la veille des trêves des fêtes, l'épidémie d'Ebola en RDC se poursuit et la guerre hybride russe dégrade le pilier informationnel. La Variance technologique continue de découpler la puissance de calcul de la stabilité sociale.",
     "pillars": {
         "technologie_ia": {
             "score": 85,
             "comment": "Incident EIM1 déjà sanctionné ; OpenAI impose un dossier de sécurité approuvé pour toute inférence de recherche, contrôle US des exportations de puces IA.",
-            "trend": "stable"
+            "trend": "down"
         },
         "environnement": {
             "score": 27,
             "comment": "El Niño record : catastrophe climatique nationale déclarée au Paraguay (>200 000 déplacés), au moins 54 morts dans le glissement de terrain de Puno au Pérou.",
-            "trend": "stable"
+            "trend": "down"
         },
         "energie": {
             "score": 55,
@@ -22,12 +22,12 @@
         "geopolitique": {
             "score": 23,
             "comment": "Frappes meurtrières en Ukraine à la veille des trêves des fêtes, Gaza et Soudan toujours en escalade, navires touchés dans le Golfe.",
-            "trend": "stable"
+            "trend": "down"
         },
         "demographie_social": {
             "score": 34,
             "comment": "378 000 déplacés par l'insécurité au Nil Bleu (Soudan) depuis janvier, faim et déplacements climatiques en hausse.",
-            "trend": "stable"
+            "trend": "down"
         },
         "finance": {
             "score": 46,
@@ -37,7 +37,7 @@
         "sante_bio": {
             "score": 52,
             "comment": "Épidémie d'Ebola en RDC en continuation sous la violence ; Kenya déclaré libre de la maladie le 23 décembre.",
-            "trend": "stable"
+            "trend": "down"
         },
         "espace": {
             "score": 48,
@@ -47,11 +47,11 @@
         "information": {
             "score": 29,
             "comment": "Guerre hybride Russie-OTAN : brèche mail de la Défense lituanienne, complot de sabotage à Gdańsk, alerte de l'OTAN sur les sabotages.",
-            "trend": "stable"
+            "trend": "down"
         }
     },
     "alerts": [
-        "📅 2030 : la Friction Géopolitique catalyse l'Entropie Climatique. Probabilité de rupture de la chaîne causale : 74%.",
+        "📅 2030 : la Friction Géopolitique catalyse l'Entropie Climatique. Indice de tension de la chaîne causale : 75/100.",
         "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
         "⚔️ Σ_CONFLICT : Tensions maximales"
     ],
