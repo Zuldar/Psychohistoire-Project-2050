@@ -1,57 +1,6 @@
 {
-    "date": "2026-12-23 23:14",
-    "stability_index": 45,
-    "model_accuracy": 96,
-    "global_analysis": "Mise à jour du 23 décembre 2026, déclenchée par la première double récupération d'un système de lancement orbital : Starship Flight 16 a rattrapé son booster Super Heavy V3 le 21 décembre puis son vaisseau Ship 43 le 22 décembre après le déploiement de 24 Starlink V3, ouvrant la voie à une réutilisation intégrale. Le reste du système mondial reste en compression : l'El Niño le plus puissant jamais mesuré force le Paraguay à déclarer une catastrophe climatique nationale, les attaques de navires à Ormuz maintiennent le Brent autour de 91 dollars, l'Ukraine frappe et est frappée à la veille des trêves des fêtes, l'épidémie d'Ebola en RDC se poursuit et la guerre hybride russe dégrade le pilier informationnel. La Variance technologique continue de découpler la puissance de calcul de la stabilité sociale.",
-    "pillars": {
-        "technologie_ia": {
-            "score": 85,
-            "comment": "Incident EIM1 déjà sanctionné ; OpenAI impose un dossier de sécurité approuvé pour toute inférence de recherche, contrôle US des exportations de puces IA.",
-            "trend": "down"
-        },
-        "environnement": {
-            "score": 27,
-            "comment": "El Niño record : catastrophe climatique nationale déclarée au Paraguay (>200 000 déplacés), au moins 54 morts dans le glissement de terrain de Puno au Pérou.",
-            "trend": "down"
-        },
-        "energie": {
-            "score": 55,
-            "comment": "Brent autour de 91 dollars après les attaques de pétroliers et méthaniers à Ormuz ; gaz européen repassé au-dessus de 70 €/MWh, flux maintenus.",
-            "trend": "stable"
-        },
-        "geopolitique": {
-            "score": 23,
-            "comment": "Frappes meurtrières en Ukraine à la veille des trêves des fêtes, Gaza et Soudan toujours en escalade, navires touchés dans le Golfe.",
-            "trend": "down"
-        },
-        "demographie_social": {
-            "score": 34,
-            "comment": "378 000 déplacés par l'insécurité au Nil Bleu (Soudan) depuis janvier, faim et déplacements climatiques en hausse.",
-            "trend": "down"
-        },
-        "finance": {
-            "score": 46,
-            "comment": "Bourses européennes en hausse pour la cinquième séance, Wall Street stable ; inflation PCE américaine à 3,8 % sur un an.",
-            "trend": "stable"
-        },
-        "sante_bio": {
-            "score": 52,
-            "comment": "Épidémie d'Ebola en RDC en continuation sous la violence ; Kenya déclaré libre de la maladie le 23 décembre.",
-            "trend": "down"
-        },
-        "espace": {
-            "score": 48,
-            "comment": "Starship Flight 16 : première double récupération d'un système de lancement orbital, booster et vaisseau rattrapés, 24 Starlink V3 déployés.",
-            "trend": "up"
-        },
-        "information": {
-            "score": 29,
-            "comment": "Guerre hybride Russie-OTAN : brèche mail de la Défense lituanienne, complot de sabotage à Gdańsk, alerte de l'OTAN sur les sabotages.",
-            "trend": "down"
-        }
-    },
     "alerts": [
-        "📅 2030 : la Friction Géopolitique catalyse l'Entropie Climatique. Indice de tension de la chaîne causale : 75/100.",
+        "📅 2029 : la Friction Géopolitique catalyse l'Entropie Climatique. Indice de tension de la chaîne causale : 76/100.",
         "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
         "⚔️ Σ_CONFLICT : Tensions maximales"
     ],
@@ -111,5 +60,56 @@
             "score": 45,
             "desc": "Retour de la guerre haute intensité"
         }
-    ]
+    ],
+    "date": "2026-12-25 18:57",
+    "global_analysis": "Mise à jour du 25 décembre 2026, déclenchée par une double escalade géopolitique : la Finlande confirme que l'objet abattu le 23 décembre dans son espace aérien, première interception depuis la Seconde Guerre mondiale, était très probablement un missile de croisière russe Kh-101 armé d'explosifs en direction d'un dépôt de munitions, sans indice d'acte délibéré contre elle ; le même jour, l'armée soudanaise affirme avoir repoussé une attaque des Forces de soutien rapide lancée depuis l'Éthiopie contre l'État de Gedaref, ouvrant un risque de régionalisation du conflit, Khartoum réclamant des réunions d'urgence. La trêve de Noël russo-ukrainienne tient globalement malgré les violations dénoncées des deux côtés. Le reste du système reste en compression : inondations meurtrières à Kinshasa sous l'El Niño record, attaques de navires persistantes à Ormuz et au large d'Oman avec un Brent autour de 88-90 dollars, épidémie d'Ebola en RDC en continuation et brèche cyber majeure divulguée à Singapour.",
+    "model_accuracy": 96,
+    "pillars": {
+        "demographie_social": {
+            "comment": "378 000 déplacés au Nil Bleu (Soudan) depuis janvier, nouveau front à Gedaref ; échéance du 31 décembre pour l'expulsion des Mahamid du Niger.",
+            "score": 34,
+            "trend": "down"
+        },
+        "energie": {
+            "comment": "Brent autour de 88-90 dollars, attaques de pétroliers persistantes à Ormuz et au large d'Oman, navire de carburant touché à Ras Isa ; flux maintenus.",
+            "score": 55,
+            "trend": "stable"
+        },
+        "environnement": {
+            "comment": "El Niño record : inondations à Kinshasa (115 morts, bilan du 24 décembre), glissement de terrain de Puno porté à 64 morts, tempête hivernale aux États-Unis.",
+            "score": 27,
+            "trend": "down"
+        },
+        "espace": {
+            "comment": "Double récupération Starship Flight 16 déjà comptée le 23 décembre ; aucun événement orbital majeur nouveau.",
+            "score": 48,
+            "trend": "up"
+        },
+        "finance": {
+            "comment": "Bourses en hausse le 24 décembre, trêve commerciale USA-Chine prolongée jusqu'en juillet 2027 ; inflation américaine toujours élevée.",
+            "score": 46,
+            "trend": "stable"
+        },
+        "geopolitique": {
+            "comment": "Kh-101 russe armé confirmé abattu en Finlande le 23 décembre, première interception depuis 1945 ; attaque des FSR depuis l'Éthiopie contre Gedaref le 25 décembre, risque de régionalisation du conflit soudanais.",
+            "score": 19,
+            "trend": "down"
+        },
+        "information": {
+            "comment": "Guerre hybride Russie-OTAN en continuation ; brèche NHG Health à Singapour divulguée le 24 décembre (1,1 million de personnes, attaque assistée par IA suspectée).",
+            "score": 29,
+            "trend": "down"
+        },
+        "sante_bio": {
+            "comment": "Ebola en RDC en continuation (13 859 cas, 6 959 décès, données au 22 décembre) ; 3 cas de MERS en Chine sans cas secondaire identifié.",
+            "score": 52,
+            "trend": "down"
+        },
+        "technologie_ia": {
+            "comment": "Incident EIM1 déjà sanctionné, reprise interne sous contrôles renforcés ; Washington va signer le contrôle des exportations de puces IA, Pékin avertit de contre-mesures.",
+            "score": 85,
+            "trend": "down"
+        }
+    },
+    "stability_index": 44
 }
