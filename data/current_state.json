@@ -1,4 +1,55 @@
 {
+    "date": "2026-12-28 18:56",
+    "stability_index": 44,
+    "model_accuracy": 96,
+    "global_analysis": "Mise à jour du 28 décembre 2026, déclenchée par l'ouverture d'un nouveau front géopolitique : dans la nuit du 27 au 28 décembre, les États-Unis ont bombardé une installation militaire et le chantier naval du port de La Havane (32 bombes guidées selon Donald Trump, un blessé selon La Havane), première attaque directe américaine contre Cuba depuis le débarquement de la baie des Cochons en 1961. Cuba a rompu ses relations diplomatiques avec Washington, ordonné le départ des diplomates américains, suspendu les vols de retour de migrants et saisi l'ONU, tandis que Washington menace d'une attaque bien plus puissante en cas de riposte et que la Russie, la Chine, le Brésil, l'Iran et la France condamnent les frappes. Le reste du système reste en compression : frappes russes meurtrières en Ukraine avant la trêve du Nouvel An, le Soudan déclare l'Éthiopie « État agresseur » après l'offensive de Gedaref déjà comptée le 25 décembre, El Niño record avec plus de 300 morts en Amérique du Sud, pétroliers toujours attaqués à Ormuz avec un Brent autour de 90 dollars, Ebola en RDC au-delà de 14 000 cas confirmés.",
+    "pillars": {
+        "technologie_ia": {
+            "score": 85,
+            "comment": "Loi américaine de contrôle des exportations de puces IA applicable le 1er janvier sans signature, première lecture d'une loi IA en Chine le 28/12, intrusion Mistral divulguée ; aucun incident majeur nouveau.",
+            "trend": "down"
+        },
+        "environnement": {
+            "score": 27,
+            "comment": "El Niño record en continuation : plus de 300 morts en Amérique du Sud, fleuve Paraguay à 9,11 m à Asunción (record), 18 000 évacués dans le nord-est de l'Argentine.",
+            "trend": "down"
+        },
+        "energie": {
+            "score": 55,
+            "comment": "Brent autour de 90-91 dollars le 28/12, pétrolier touché au large de Khasab (Oman) le 27/12, Ormuz toujours perturbé ; flux maintenus, pas de pénurie.",
+            "trend": "stable"
+        },
+        "geopolitique": {
+            "score": 14,
+            "comment": "Frappes américaines sur le port de La Havane le 28/12 (32 bombes guidées, première attaque directe depuis 1961), Cuba rompt ses relations diplomatiques et Washington menace de frappes plus puissantes en cas de riposte ; frappes russes meurtrières en Ukraine et escalade Soudan-Éthiopie en continuation.",
+            "trend": "down"
+        },
+        "demographie_social": {
+            "score": 34,
+            "comment": "Milliers de civils fuient Gedaref, Cuba suspend les vols de retour de migrants depuis les États-Unis, affrontements meurtriers au Bangladesh autour du retour de Sheikh Hasina.",
+            "trend": "down"
+        },
+        "finance": {
+            "score": 46,
+            "comment": "Marchés en léger repli le 28/12 (S&P 500 futures -0,3 %, Kospi -1,4 à -2 % sur les puces), aucune correction ni crise bancaire.",
+            "trend": "stable"
+        },
+        "sante_bio": {
+            "score": 52,
+            "comment": "Ebola en RDC : 14 001 cas confirmés et 7 066 morts au 27/12, transmission en légère accélération, attaques contre les centres de soins ; continuation, pas de nouvelle menace.",
+            "trend": "down"
+        },
+        "espace": {
+            "score": 48,
+            "comment": "Aucun événement orbital majeur nouveau ; double récupération Starship Flight 16 déjà comptée le 23/12.",
+            "trend": "up"
+        },
+        "information": {
+            "score": 29,
+            "comment": "Attaques assistées par IA contre plus de 50 sociétés de paiement chinoises et série d'incidents cyber bancaires en continuation, sans perte d'infrastructure critique.",
+            "trend": "down"
+        }
+    },
     "alerts": [
         "📅 2029 : la Friction Géopolitique catalyse l'Entropie Climatique. Indice de tension de la chaîne causale : 76/100.",
         "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
@@ -60,56 +111,5 @@
             "score": 45,
             "desc": "Retour de la guerre haute intensité"
         }
-    ],
-    "date": "2026-12-25 18:57",
-    "global_analysis": "Mise à jour du 25 décembre 2026, déclenchée par une double escalade géopolitique : la Finlande confirme que l'objet abattu le 23 décembre dans son espace aérien, première interception depuis la Seconde Guerre mondiale, était très probablement un missile de croisière russe Kh-101 armé d'explosifs en direction d'un dépôt de munitions, sans indice d'acte délibéré contre elle ; le même jour, l'armée soudanaise affirme avoir repoussé une attaque des Forces de soutien rapide lancée depuis l'Éthiopie contre l'État de Gedaref, ouvrant un risque de régionalisation du conflit, Khartoum réclamant des réunions d'urgence. La trêve de Noël russo-ukrainienne tient globalement malgré les violations dénoncées des deux côtés. Le reste du système reste en compression : inondations meurtrières à Kinshasa sous l'El Niño record, attaques de navires persistantes à Ormuz et au large d'Oman avec un Brent autour de 88-90 dollars, épidémie d'Ebola en RDC en continuation et brèche cyber majeure divulguée à Singapour.",
-    "model_accuracy": 96,
-    "pillars": {
-        "demographie_social": {
-            "comment": "378 000 déplacés au Nil Bleu (Soudan) depuis janvier, nouveau front à Gedaref ; échéance du 31 décembre pour l'expulsion des Mahamid du Niger.",
-            "score": 34,
-            "trend": "down"
-        },
-        "energie": {
-            "comment": "Brent autour de 88-90 dollars, attaques de pétroliers persistantes à Ormuz et au large d'Oman, navire de carburant touché à Ras Isa ; flux maintenus.",
-            "score": 55,
-            "trend": "stable"
-        },
-        "environnement": {
-            "comment": "El Niño record : inondations à Kinshasa (115 morts, bilan du 24 décembre), glissement de terrain de Puno porté à 64 morts, tempête hivernale aux États-Unis.",
-            "score": 27,
-            "trend": "down"
-        },
-        "espace": {
-            "comment": "Double récupération Starship Flight 16 déjà comptée le 23 décembre ; aucun événement orbital majeur nouveau.",
-            "score": 48,
-            "trend": "up"
-        },
-        "finance": {
-            "comment": "Bourses en hausse le 24 décembre, trêve commerciale USA-Chine prolongée jusqu'en juillet 2027 ; inflation américaine toujours élevée.",
-            "score": 46,
-            "trend": "stable"
-        },
-        "geopolitique": {
-            "comment": "Kh-101 russe armé confirmé abattu en Finlande le 23 décembre, première interception depuis 1945 ; attaque des FSR depuis l'Éthiopie contre Gedaref le 25 décembre, risque de régionalisation du conflit soudanais.",
-            "score": 19,
-            "trend": "down"
-        },
-        "information": {
-            "comment": "Guerre hybride Russie-OTAN en continuation ; brèche NHG Health à Singapour divulguée le 24 décembre (1,1 million de personnes, attaque assistée par IA suspectée).",
-            "score": 29,
-            "trend": "down"
-        },
-        "sante_bio": {
-            "comment": "Ebola en RDC en continuation (13 859 cas, 6 959 décès, données au 22 décembre) ; 3 cas de MERS en Chine sans cas secondaire identifié.",
-            "score": 52,
-            "trend": "down"
-        },
-        "technologie_ia": {
-            "comment": "Incident EIM1 déjà sanctionné, reprise interne sous contrôles renforcés ; Washington va signer le contrôle des exportations de puces IA, Pékin avertit de contre-mesures.",
-            "score": 85,
-            "trend": "down"
-        }
-    },
-    "stability_index": 44
+    ]
 }

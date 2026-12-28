@@ -2019,15 +2019,15 @@
         "year": "2026",
         "stability_index": 44,
         "pillars": {
-            "demographie_social": 34,
-            "energie": 55,
+            "technologie_ia": 85,
             "environnement": 27,
-            "espace": 48,
+            "energie": 55,
+            "geopolitique": 14,
+            "demographie_social": 34,
             "finance": 46,
-            "geopolitique": 19,
-            "information": 29,
             "sante_bio": 52,
-            "technologie_ia": 85
+            "espace": 48,
+            "information": 29
         },
         "description": ""
     }
