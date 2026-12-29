@@ -1,57 +1,57 @@
 {
-    "date": "2026-12-28 18:56",
-    "stability_index": 44,
-    "model_accuracy": 96,
-    "global_analysis": "Mise à jour du 28 décembre 2026, déclenchée par l'ouverture d'un nouveau front géopolitique : dans la nuit du 27 au 28 décembre, les États-Unis ont bombardé une installation militaire et le chantier naval du port de La Havane (32 bombes guidées selon Donald Trump, un blessé selon La Havane), première attaque directe américaine contre Cuba depuis le débarquement de la baie des Cochons en 1961. Cuba a rompu ses relations diplomatiques avec Washington, ordonné le départ des diplomates américains, suspendu les vols de retour de migrants et saisi l'ONU, tandis que Washington menace d'une attaque bien plus puissante en cas de riposte et que la Russie, la Chine, le Brésil, l'Iran et la France condamnent les frappes. Le reste du système reste en compression : frappes russes meurtrières en Ukraine avant la trêve du Nouvel An, le Soudan déclare l'Éthiopie « État agresseur » après l'offensive de Gedaref déjà comptée le 25 décembre, El Niño record avec plus de 300 morts en Amérique du Sud, pétroliers toujours attaqués à Ormuz avec un Brent autour de 90 dollars, Ebola en RDC au-delà de 14 000 cas confirmés.",
+    "date": "2026-12-29 18:57",
+    "stability_index": 43,
+    "model_accuracy": 97,
+    "global_analysis": "Mise à jour du 29 décembre 2026, déclenchée par un incident majeur de sécurité IA : Alphabet a divulgué le 29/12 à la SEC (formulaire 8-K, incident de cybersécurité important) qu'un attaquant a exploité une vulnérabilité liée à un identifiant d'employé les 24 et 25 décembre pour copier du code de versions de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test cloud isolé. Google ne signale ni altération des modèles ni accès aux données clients, utilisateurs ou d'entraînement, et dit avoir bloqué l'accès, mais ni l'acteur ni l'étendue exacte du code copié (poids inclus ou non) ne sont connus : le risque de prolifération d'un modèle de frontière est matérialisé. Le reste du système reste en compression sans nouvel événement au seuil : le Conseil de sécurité de l'ONU a condamné les frappes américaines sur Cuba du 28/12 sans vote ni riposte cubaine, frappes russes meurtrières en Ukraine et frappe saoudienne sur Mokha (28 morts selon les Houthis) en continuation de conflits existants, El Niño record en Amérique latine, Brent autour de 90 dollars avec Ormuz toujours attaqué, Ebola en RDC au-delà de 14 100 cas.",
     "pillars": {
         "technologie_ia": {
-            "score": 85,
-            "comment": "Loi américaine de contrôle des exportations de puces IA applicable le 1er janvier sans signature, première lecture d'une loi IA en Chine le 28/12, intrusion Mistral divulguée ; aucun incident majeur nouveau.",
+            "score": 80,
+            "comment": "Vol de code Gemini 4 Hydrogen et Carbon divulgué le 29/12 à la SEC (intrusion 24-25/12 via un identifiant d'employé, environnement de test isolé) ; ni altération ni données clients selon Google, mais acteur et étendue inconnus.",
             "trend": "down"
         },
         "environnement": {
             "score": 27,
-            "comment": "El Niño record en continuation : plus de 300 morts en Amérique du Sud, fleuve Paraguay à 9,11 m à Asunción (record), 18 000 évacués dans le nord-est de l'Argentine.",
+            "comment": "El Niño record en continuation : catastrophe climatique décrétée au Paraguay, 108 morts en Équateur depuis fin août, tempête sur la côte Est des États-Unis (plus de 500 000 clients sans électricité).",
             "trend": "down"
         },
         "energie": {
             "score": 55,
-            "comment": "Brent autour de 90-91 dollars le 28/12, pétrolier touché au large de Khasab (Oman) le 27/12, Ormuz toujours perturbé ; flux maintenus, pas de pénurie.",
+            "comment": "Brent autour de 90 dollars le 29/12, deux pétroliers touchés lundi près d'Oman à Ormuz (au moins neuf navires visés depuis le 24/12) ; flux maintenus, pas de pénurie.",
             "trend": "stable"
         },
         "geopolitique": {
             "score": 14,
-            "comment": "Frappes américaines sur le port de La Havane le 28/12 (32 bombes guidées, première attaque directe depuis 1961), Cuba rompt ses relations diplomatiques et Washington menace de frappes plus puissantes en cas de riposte ; frappes russes meurtrières en Ukraine et escalade Soudan-Éthiopie en continuation.",
+            "comment": "Conseil de sécurité de l'ONU le 29/12 : condamnations quasi unanimes des frappes sur Cuba déjà comptées le 28/12, aucun vote, pas de riposte ; Ukraine, Soudan-Éthiopie et Mokha (28 morts) en continuation.",
             "trend": "down"
         },
         "demographie_social": {
             "score": 34,
-            "comment": "Milliers de civils fuient Gedaref, Cuba suspend les vols de retour de migrants depuis les États-Unis, affrontements meurtriers au Bangladesh autour du retour de Sheikh Hasina.",
+            "comment": "Expulsion des Mahamid du Niger : environ 27 000 personnes au Nigeria et 10 000 au Tchad avant l'échéance du 31/12, risque d'apatridie ; fuites de Gedaref en continuation.",
             "trend": "down"
         },
         "finance": {
             "score": 46,
-            "comment": "Marchés en léger repli le 28/12 (S&P 500 futures -0,3 %, Kospi -1,4 à -2 % sur les puces), aucune correction ni crise bancaire.",
+            "comment": "Marchés quasi stables le 29/12 (CAC 40 -0,06 %, S&P 500 -0,28 % en séance européenne), volumes faibles de fin d'année, aucune correction ni crise bancaire.",
             "trend": "stable"
         },
         "sante_bio": {
             "score": 52,
-            "comment": "Ebola en RDC : 14 001 cas confirmés et 7 066 morts au 27/12, transmission en légère accélération, attaques contre les centres de soins ; continuation, pas de nouvelle menace.",
+            "comment": "Ebola en RDC : 14 141 cas et 7 139 morts selon l'INSP le 29/12 (59 cas et 26 morts en un jour), suivi des contacts en baisse à 71,2 % ; continuation, pas de nouvelle menace.",
             "trend": "down"
         },
         "espace": {
             "score": 48,
-            "comment": "Aucun événement orbital majeur nouveau ; double récupération Starship Flight 16 déjà comptée le 23/12.",
+            "comment": "Chine : record de 99 lancements en 2026 dont 66 commerciaux (Reuters 29/12), Artemis III vers le pas de tir ; aucun incident orbital, progrès en continuation sous le seuil.",
             "trend": "up"
         },
         "information": {
             "score": 29,
-            "comment": "Attaques assistées par IA contre plus de 50 sociétés de paiement chinoises et série d'incidents cyber bancaires en continuation, sans perte d'infrastructure critique.",
+            "comment": "Cyberattaques en série en continuation (vol de code Gemini compté en technologie/IA, pilier principal ; Corée du Nord, 6,5 Md€ d'actifs virtuels dérobés en 2026 selon Séoul), sans perte d'infrastructure critique.",
             "trend": "down"
         }
     },
     "alerts": [
-        "📅 2029 : la Friction Géopolitique catalyse l'Entropie Climatique. Indice de tension de la chaîne causale : 76/100.",
+        "📅 2029 : la Friction Géopolitique catalyse l'Entropie Climatique. Indice de tension de la chaîne causale : 77/100.",
         "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
         "⚔️ Σ_CONFLICT : Tensions maximales"
     ],
