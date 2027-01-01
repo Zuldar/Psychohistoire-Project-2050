@@ -3,7 +3,6 @@
     "predicted_score_for_today": 43,
     "accuracy_history": [
         97,
-        97,
         94,
         100,
         100,
@@ -11,6 +10,7 @@
         100,
         97,
         100,
-        97
+        97,
+        100
     ]
 }

@@ -1,0 +1,115 @@
+{
+    "date": "2027-01-01 18:56",
+    "stability_index": 43,
+    "model_accuracy": 98,
+    "global_analysis": "Mise à jour du 1er janvier 2027, déclenchée par la vague de cyberattaques contre l'État français : le 31 décembre, le ministère de l'Intérieur a confirmé une compromission de données personnelles chez France Titres (ANTS, cartes d'identité, passeports, permis de conduire), le parquet de Paris a réuni en une seule enquête quatre attaques (Assemblée nationale, cadastre DGFiP, France Titres, site d'information Parcoursup) attribuées à un même acteur malveillant, impots.gouv.fr est suspendu par précaution jusqu'au 4 janvier, les sites publics du ministère de l'Intérieur sont fermés trois jours et le Premier ministre présidera une cellule interministérielle de crise lundi. Les volumes revendiqués par le pirate (120 millions de lignes de permis, 70 000 copies de pièces d'identité) ne sont pas confirmés et aucune infrastructure critique n'est perdue, d'où un ajustement de -4 sur le pilier information (cyberattaque majeure). Le reste du système reste en compression sans nouvel événement au seuil : explosions non vérifiées près de Bandar Abbas démenties par le Centcom et Trump affirmant que rien n'est imminent contre l'Iran, trêve de 48 h en Ukraine globalement tenue malgré des violations, dialogue évoqué à Cuba sans seconde frappe, avalanches au Cachemire indien (72 morts) et pluies El Niño au Pérou en continuation, Brent à 90,33 dollars, Ebola en RDC en continuation.",
+    "pillars": {
+        "technologie_ia": {
+            "score": 80,
+            "comment": "Vol de code Gemini 4 déjà compté le 29/12 ; Anthropic dit avoir bloqué une tentative d'intrusion à la même période, rien volé selon elle. L'IA invoquée dans la vague cyber française n'est pas établie (pilier secondaire, sous le seuil).",
+            "trend": "stable"
+        },
+        "environnement": {
+            "score": 27,
+            "comment": "Avalanches au Cachemire indien : 72 morts et 10 disparus selon la police le 01/01 (événements des 27-28/12 découverts tardivement), pluies El Niño au Pérou (plus de 100 morts), tempête en Californie ; continuation, sous le seuil.",
+            "trend": "stable"
+        },
+        "energie": {
+            "score": 55,
+            "comment": "Brent à 90,33 dollars fin 2026 (+7,1 % le 31/12) sur les craintes de frappes sur l'Iran et les mines d'Ormuz ; sous les 100 dollars, flux maintenus, pas de pénurie.",
+            "trend": "stable"
+        },
+        "geopolitique": {
+            "score": 14,
+            "comment": "Explosions près de Bandar Abbas non vérifiées, Centcom dément toute frappe, Trump dit rien d'imminent contre l'Iran ; trêve Ukraine de 48 h globalement tenue, Cuba sans seconde frappe et dialogue évoqué. Net sous le seuil.",
+            "trend": "stable"
+        },
+        "demographie_social": {
+            "score": 34,
+            "comment": "Échéance d'expulsion des Mahamid du Niger passée le 31/12, plus de 625 000 réfugiés au Kenya menacés de perdre l'aide alimentaire, protestations du Hezbollah à Beyrouth ; continuation, sous le seuil.",
+            "trend": "stable"
+        },
+        "finance": {
+            "score": 46,
+            "comment": "Marchés fermés le 01/01 ; dernière séance 2026 en léger repli (S&P 500 -0,9 %, CAC 40 -0,32 %), aucune correction ni crise bancaire.",
+            "trend": "stable"
+        },
+        "sante_bio": {
+            "score": 52,
+            "comment": "Ebola en RDC en continuation (plus de 14 000 cas, plus de 7 000 morts) ; aucun signal nouveau de menace pandémique le 01/01.",
+            "trend": "stable"
+        },
+        "espace": {
+            "score": 48,
+            "comment": "Stratégie spatiale américaine du 29/12 réservant une réponse armée aux attaques contre satellites, Russie proposant des négociations sur les armes spatiales ; aucun incident orbital, sous le seuil.",
+            "trend": "stable"
+        },
+        "information": {
+            "score": 25,
+            "comment": "Vague cyber contre l'État français : compromission de données confirmée chez France Titres (ANTS) le 31/12, quatre attaques réunies en une enquête pour un même acteur, impots.gouv suspendu jusqu'au 04/01, sites de l'Intérieur fermés trois jours, cellule de crise lundi ; volumes revendiqués non confirmés.",
+            "trend": "down"
+        }
+    },
+    "alerts": [
+        "📅 2030 : la Friction Géopolitique catalyse la Corruption de la Noosphère. Indice de tension de la chaîne causale : 77/100.",
+        "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
+        "⚔️ Σ_CONFLICT : Tensions maximales"
+    ],
+    "archives": [
+        {
+            "year": "1914",
+            "score": 30,
+            "desc": "Rupture de l'équilibre des alliances"
+        },
+        {
+            "year": "1918",
+            "score": 42,
+            "desc": "Effondrement démographique viral"
+        },
+        {
+            "year": "1929",
+            "score": 45,
+            "desc": "Dislocation des vecteurs de crédit"
+        },
+        {
+            "year": "1939",
+            "score": 20,
+            "desc": "Friction cinétique globale"
+        },
+        {
+            "year": "1945",
+            "score": 10,
+            "desc": "Entropie géopolitique maximale"
+        },
+        {
+            "year": "1962",
+            "score": 62,
+            "desc": "Tension nucléaire critique"
+        },
+        {
+            "year": "1973",
+            "score": 65,
+            "desc": "Choc des ressources fossiles"
+        },
+        {
+            "year": "2001",
+            "score": 58,
+            "desc": "Asymétrie sécuritaire globale"
+        },
+        {
+            "year": "2008",
+            "score": 50,
+            "desc": "Toxicité des actifs financiers"
+        },
+        {
+            "year": "2020",
+            "score": 45,
+            "desc": "Pandémie systémique de classe 4"
+        },
+        {
+            "year": "2022",
+            "score": 45,
+            "desc": "Retour de la guerre haute intensité"
+        }
+    ]
+}
