@@ -1,20 +1,5 @@
 [
     {
-        "year": "2026-01-30 17:52",
-        "stability_index": 48,
-        "pillars": {
-            "technologie_ia": 85,
-            "environnement": 36,
-            "energie": 52,
-            "geopolitique": 28,
-            "demographie_social": 40,
-            "finance": 45,
-            "sante_bio": 62,
-            "espace": 38,
-            "information": 38
-        }
-    },
-    {
         "year": "2026-02-15 10:24",
         "stability_index": 48,
         "pillars": {
@@ -177,6 +162,21 @@
             "sante_bio": 52,
             "espace": 48,
             "information": 29
+        }
+    },
+    {
+        "year": "2027-01-01 18:56",
+        "stability_index": 43,
+        "pillars": {
+            "technologie_ia": 80,
+            "environnement": 27,
+            "energie": 55,
+            "geopolitique": 14,
+            "demographie_social": 34,
+            "finance": 46,
+            "sante_bio": 52,
+            "espace": 48,
+            "information": 25
         }
     }
 ]

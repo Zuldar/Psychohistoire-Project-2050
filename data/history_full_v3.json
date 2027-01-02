@@ -2033,17 +2033,17 @@
     },
     {
         "year": "2027",
-        "stability_index": 43,
+        "stability_index": 42,
         "pillars": {
-            "technologie_ia": 80,
-            "environnement": 27,
-            "energie": 55,
-            "geopolitique": 14,
             "demographie_social": 34,
-            "finance": 46,
-            "sante_bio": 52,
+            "energie": 55,
+            "environnement": 27,
             "espace": 48,
-            "information": 25
+            "finance": 46,
+            "geopolitique": 8,
+            "information": 25,
+            "sante_bio": 52,
+            "technologie_ia": 80
         },
         "description": ""
     }

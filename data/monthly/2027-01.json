@@ -1,57 +1,6 @@
 {
-    "date": "2027-01-01 18:56",
-    "stability_index": 43,
-    "model_accuracy": 98,
-    "global_analysis": "Mise à jour du 1er janvier 2027, déclenchée par la vague de cyberattaques contre l'État français : le 31 décembre, le ministère de l'Intérieur a confirmé une compromission de données personnelles chez France Titres (ANTS, cartes d'identité, passeports, permis de conduire), le parquet de Paris a réuni en une seule enquête quatre attaques (Assemblée nationale, cadastre DGFiP, France Titres, site d'information Parcoursup) attribuées à un même acteur malveillant, impots.gouv.fr est suspendu par précaution jusqu'au 4 janvier, les sites publics du ministère de l'Intérieur sont fermés trois jours et le Premier ministre présidera une cellule interministérielle de crise lundi. Les volumes revendiqués par le pirate (120 millions de lignes de permis, 70 000 copies de pièces d'identité) ne sont pas confirmés et aucune infrastructure critique n'est perdue, d'où un ajustement de -4 sur le pilier information (cyberattaque majeure). Le reste du système reste en compression sans nouvel événement au seuil : explosions non vérifiées près de Bandar Abbas démenties par le Centcom et Trump affirmant que rien n'est imminent contre l'Iran, trêve de 48 h en Ukraine globalement tenue malgré des violations, dialogue évoqué à Cuba sans seconde frappe, avalanches au Cachemire indien (72 morts) et pluies El Niño au Pérou en continuation, Brent à 90,33 dollars, Ebola en RDC en continuation.",
-    "pillars": {
-        "technologie_ia": {
-            "score": 80,
-            "comment": "Vol de code Gemini 4 déjà compté le 29/12 ; Anthropic dit avoir bloqué une tentative d'intrusion à la même période, rien volé selon elle. L'IA invoquée dans la vague cyber française n'est pas établie (pilier secondaire, sous le seuil).",
-            "trend": "stable"
-        },
-        "environnement": {
-            "score": 27,
-            "comment": "Avalanches au Cachemire indien : 72 morts et 10 disparus selon la police le 01/01 (événements des 27-28/12 découverts tardivement), pluies El Niño au Pérou (plus de 100 morts), tempête en Californie ; continuation, sous le seuil.",
-            "trend": "stable"
-        },
-        "energie": {
-            "score": 55,
-            "comment": "Brent à 90,33 dollars fin 2026 (+7,1 % le 31/12) sur les craintes de frappes sur l'Iran et les mines d'Ormuz ; sous les 100 dollars, flux maintenus, pas de pénurie.",
-            "trend": "stable"
-        },
-        "geopolitique": {
-            "score": 14,
-            "comment": "Explosions près de Bandar Abbas non vérifiées, Centcom dément toute frappe, Trump dit rien d'imminent contre l'Iran ; trêve Ukraine de 48 h globalement tenue, Cuba sans seconde frappe et dialogue évoqué. Net sous le seuil.",
-            "trend": "stable"
-        },
-        "demographie_social": {
-            "score": 34,
-            "comment": "Échéance d'expulsion des Mahamid du Niger passée le 31/12, plus de 625 000 réfugiés au Kenya menacés de perdre l'aide alimentaire, protestations du Hezbollah à Beyrouth ; continuation, sous le seuil.",
-            "trend": "stable"
-        },
-        "finance": {
-            "score": 46,
-            "comment": "Marchés fermés le 01/01 ; dernière séance 2026 en léger repli (S&P 500 -0,9 %, CAC 40 -0,32 %), aucune correction ni crise bancaire.",
-            "trend": "stable"
-        },
-        "sante_bio": {
-            "score": 52,
-            "comment": "Ebola en RDC en continuation (plus de 14 000 cas, plus de 7 000 morts) ; aucun signal nouveau de menace pandémique le 01/01.",
-            "trend": "stable"
-        },
-        "espace": {
-            "score": 48,
-            "comment": "Stratégie spatiale américaine du 29/12 réservant une réponse armée aux attaques contre satellites, Russie proposant des négociations sur les armes spatiales ; aucun incident orbital, sous le seuil.",
-            "trend": "stable"
-        },
-        "information": {
-            "score": 25,
-            "comment": "Vague cyber contre l'État français : compromission de données confirmée chez France Titres (ANTS) le 31/12, quatre attaques réunies en une enquête pour un même acteur, impots.gouv suspendu jusqu'au 04/01, sites de l'Intérieur fermés trois jours, cellule de crise lundi ; volumes revendiqués non confirmés.",
-            "trend": "down"
-        }
-    },
     "alerts": [
-        "📅 2030 : la Friction Géopolitique catalyse la Corruption de la Noosphère. Indice de tension de la chaîne causale : 77/100.",
+        "📅 2030 : la Friction Géopolitique catalyse la Corruption de la Noosphère. Indice de tension de la chaîne causale : 78/100.",
         "⚠️ Ω_BIOSPHERE : Seuil critique atteint",
         "⚔️ Σ_CONFLICT : Tensions maximales"
     ],
@@ -111,5 +60,56 @@
             "score": 45,
             "desc": "Retour de la guerre haute intensité"
         }
-    ]
+    ],
+    "date": "2027-01-02 18:57",
+    "global_analysis": "Mise à jour du 2 janvier 2027, déclenchée par la reprise de la guerre contre l'Iran : dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une nouvelle campagne de bombardements massifs contre l'Iran après plusieurs mois de relative accalmie, visant notamment de hauts dirigeants ; Donald Trump a annoncé samedi la mort du guide suprême Mojtaba Khamenei (annonce américaine non confirmée par Téhéran à ce stade), et l'Iran a riposté par des missiles et drones contre Israël et plusieurs pays du Golfe, la France envoyant la frégate Forbin vers Chypre. Barème V2 nouveau conflit majeur/escalade : géopolitique -6 (14 → 8). Pilier secondaire énergie estimé -3, sous le seuil donc non appliqué par la veille : les Gardiens de la révolution interdisent aux pétroliers d'accoster dans les terminaux du Golfe et du golfe d'Oman, QatarEnergy a suspendu ses ports de Ras Laffan et Mesaieed jusqu'à nouvel ordre, Oman a ordonné aux navires de quitter ses eaux, le Brent (90,33 dollars jeudi) est attendu vers 100 dollars lundi. Le reste est en continuation ou sous le seuil : trêve du Nouvel An en Ukraine expirée avec violations massives revendiquées des deux côtés, tempête Éric en France (550 000 foyers sans électricité), vague cyber française déjà comptée le 01/01 sans ampleur nouvelle confirmée, Ebola en RDC en continuation, marchés fermés le week-end.",
+    "model_accuracy": 98,
+    "pillars": {
+        "demographie_social": {
+            "comment": "Fermetures d'espaces aériens au Moyen-Orient et vols perturbés après la riposte iranienne, un mort par débris à Dubaï ; traversées de la Manche en baisse en 2026. Estimé -1/-2, sous le seuil.",
+            "score": 34,
+            "trend": "stable"
+        },
+        "energie": {
+            "comment": "Pilier secondaire de la reprise de guerre en Iran, estimé -3 (moitié du principal, sous le seuil, non appliqué) : pétroliers interdits d'accoster dans les terminaux du Golfe, ports qataris de Ras Laffan et Mesaieed suspendus, Brent attendu vers 100 dollars lundi après 90,33 dollars jeudi.",
+            "score": 55,
+            "trend": "stable"
+        },
+        "environnement": {
+            "comment": "Tempête Éric en France : 550 000 foyers sans électricité, inondations dans le Sud-Ouest ; canicule à Perth (43 °C), crues à Sulawesi (4 morts) ; avalanches du Cachemire déjà intégrées. Estimé -2/-3, sous le seuil.",
+            "score": 27,
+            "trend": "stable"
+        },
+        "espace": {
+            "comment": "Aucun incident orbital ni militarisation nouvelle le 02/01 ; retards aériens mineurs à modérés sur les aéroports américains suivis par World Monitor (proxy).",
+            "score": 48,
+            "trend": "stable"
+        },
+        "finance": {
+            "comment": "Marchés fermés le week-end ; pétrole de gré à gré en hausse d'environ 8 % samedi, bitcoin en baisse d'environ 5 % sous 47 000 dollars, rendement américain à 10 ans au-dessus de 5 %. Aucune correction constatée, estimé -2.",
+            "score": 46,
+            "trend": "stable"
+        },
+        "geopolitique": {
+            "comment": "Reprise des bombardements massifs américano-israéliens sur l'Iran dans la nuit du 1er au 2/01 après des mois d'accalmie, Trump annonce la mort du guide suprême Khamenei (non confirmée par Téhéran), riposte iranienne contre Israël et le Golfe, frégate française vers Chypre ; trêve Ukraine expirée. -6, seuil franchi.",
+            "score": 8,
+            "trend": "down"
+        },
+        "information": {
+            "comment": "Vague cyber française déjà comptée -4 le 01/01 : France Titres toujours fermé sans date de réouverture, impots.gouv.fr attendu lundi, site de Bourges piraté dans la nuit du 31/12 au 01/01 sans fuite confirmée ; ampleur non confirmée, pas de nouveau comptage.",
+            "score": 25,
+            "trend": "down"
+        },
+        "sante_bio": {
+            "comment": "Ebola en RDC en continuation (14 172 cas confirmés et 7 143 morts au 27/12 selon le CDC) ; aucun signal nouveau de menace pandémique le 02/01.",
+            "score": 52,
+            "trend": "stable"
+        },
+        "technologie_ia": {
+            "comment": "Kit d'exploitation iOS d0wnp0ur publié et utilisé dès le 27/12, loi new-yorkaise sur la sécurité de l'IA entrée en vigueur le 01/01, loi américaine sur les puces IA devenue loi ; effets opposés, net sous le seuil. Vol Gemini déjà compté le 29/12.",
+            "score": 80,
+            "trend": "stable"
+        }
+    },
+    "stability_index": 42
 }
